@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Flask build/runtime artefacts
+instance/
+*.log
+
+# App binaries (DO NOT COMMIT)
+vigilance360/base/static/models/*
+vigilance360/base/static/uploads/*
+vigilance360/base/static/outputs/*
+vigilance360/base/static/graphs/*
+
+# Secrets
+.env
